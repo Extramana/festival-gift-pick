@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.festival.giftpick",
+    "vendor": "festivalgiftpick",
+    "versionCode": 21,
+    "versionName": "0.6.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}

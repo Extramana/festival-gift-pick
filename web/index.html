@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <title>节礼 · 选品工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">节</span><span>节礼</span><small>选品工作台</small></div>
+    <span id="connection" class="connection" role="status">正在连接</span>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>节日选品调研</h1>
+      <p>先从小红书笔记筛选礼物类目，再按类目查找具体商品和报价线索。</p>
+    </section>
+    <form id="access" class="card access" hidden>
+      <label>电脑服务访问令牌 <input name="token" type="password" required autocomplete="off"></label>
+      <button>连接服务</button>
+    </form>
+    <div class="workspace">
+      <aside>
+        <section class="card">
+          <h2>新建调研</h2>
+          <form id="scene">
+            <label>节日 <input name="festival" maxlength="40" placeholder="例如 圣诞节" required></label>
+            <label>送礼对象 <input name="recipient" maxlength="40" placeholder="例如 朋友" required></label>
+            <label>预算上限（元） <input type="number" name="budget" min="1" max="100000" step="1" placeholder="例如 200" required></label>
+            <button id="submit">开始调研</button>
+          </form>
+        </section>
+        <section class="card history">
+          <div class="row"><h2>任务记录</h2><button id="refresh" class="quiet" type="button">刷新</button></div>
+          <div id="jobs"><p class="muted">正在读取任务</p></div>
+        </section>
+      </aside>
+      <section id="result" class="card result" aria-label="任务结果">
+        <div class="empty">
+          <h2>查看选品报告</h2>
+          <p>提交调研或选择一条任务，进度和报告会显示在这里。</p>
+        </div>
+      </section>
+    </div>
+    <p id="notice" role="alert" hidden></p>
+  </main>
+</body>
+</html>

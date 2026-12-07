@@ -1,0 +1,11 @@
+{
+  "name": "festival-gift-pick",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "probe:xhs": "node --env-file-if-exists=.env scripts/probe-xhs.mjs",
+    "test": "node --test"
+  }
+}

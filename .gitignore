@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+.data/
+node_modules/
+local.properties
+.idea/
+.hvigor/
+oh_modules/
+harmony/**/build/
+/harmony/.sign/
+*.hap
+*.p12
+*.p7b
+
+# 旧版调试记录和源码归档留在本地
+/MOBILE_DEBUG.md
+/festival-gift-pick-source.zip
